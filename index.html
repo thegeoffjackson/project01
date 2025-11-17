@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Election 2025 Results</title>
+    <!-- MUST use an external stylesheet --><link rel="stylesheet" href="styles.css">
+    <!-- Load Tailwind CSS via CDN for rapid styling --><script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header Section --><header id="header" class="bg-blue-900 text-white shadow-xl">
+        <div class="container mx-auto p-4 flex justify-between items-center">
+            <h1 class="text-3xl font-bold">Philadelphia Municipal Election 2025</h1>
+            <p class="text-sm font-light">Official General Election Results</p>
+        </div>
+    </header>
+
+    <!-- Navigation Section - Internal Links --><nav class="bg-blue-700 sticky top-0 z-10 shadow-lg">
+        <div class="container mx-auto">
+            <ul class="flex justify-center space-x-6 py-3 text-white font-semibold">
+                <li><a href="#da-results" class="hover:text-yellow-300 transition duration-300">District Attorney</a></li>
+                <li><a href="#controller-results" class="hover:text-yellow-300 transition duration-300">City Controller</a></li>
+                <li><a href="#about-us" class="hover:text-yellow-300 transition duration-300">About Data</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content Area --><main class="container mx-auto p-4 lg:p-8">
+
+        <h2 class="text-4xl font-extrabold text-gray-900 mt-6 mb-8 text-center">Certified Election Results</h2>
+
+        <!-- Section 1: District Attorney Results --><section id="da-results" class="mb-12 pt-10 border-t-4 border-blue-600">
+            <h3 class="text-3xl font-bold mb-6 text-blue-800">District Attorney Race</h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                
+                <!-- Candidate 1: Larry Krasner (Democrat) --><div class="candidate-card shadow-lg hover:shadow-2xl transition duration-300">
+                    <img src="Krasner.jpg" alt="Image of Larry Krasner" class="candidate-image">
+                    <p class="candidate-name text-2xl font-semibold mt-4">
+                        <a href="https://krasnerforda.com/" target="_blank" rel="noopener noreferrer" class="hover:underline">Larry Krasner</a>
+                    </p>
+                    <p class="party-label text-xl font-bold party-democrat">Democrat</p>
+                    <p class="vote-count text-lg mt-2">Votes Received: <span class="font-extrabold text-blue-900">272,603</span></p>
+                </div>
+
+                <!-- Candidate 2: Pat Dugan (Republican) --><div class="candidate-card shadow-lg hover:shadow-2xl transition duration-300">
+                    <img src="Dugan.jpg" alt="Image of Pat Dugan" class="candidate-image">
+                    <p class="candidate-name text-2xl font-semibold mt-4">
+                        <a href="https://www.judgeduganforda.com/" target="_blank" rel="noopener noreferrer" class="hover:underline">Pat Dugan</a>
+                    </p>
+                    <p class="party-label text-xl font-bold party-republican">Republican</p>
+                    <p class="vote-count text-lg mt-2">Votes Received: <span class="font-extrabold text-blue-900">85,759</span></p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Section 2: City Controller Results --><section id="controller-results" class="mb-12 pt-10 border-t-4 border-blue-600">
+            <h3 class="text-3xl font-bold mb-6 text-blue-800">City Controller Race</h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                <!-- Candidate 1: Christy Brady (Democrat) --><div class="candidate-card shadow-lg hover:shadow-2xl transition duration-300">
+                    <img src="Brady.jpg" alt="Image of Christy Brady" class="candidate-image">
+                    <p class="candidate-name text-2xl font-semibold mt-4">
+                        <a href="https://bradyforcontroller.com/" target="_blank" rel="noopener noreferrer" class="hover:underline">Christy Brady</a>
+                    </p>
+                    <p class="party-label text-xl font-bold party-democrat">Democrat</p>
+                    <p class="vote-count text-lg mt-2">Votes Received: <span class="font-extrabold text-blue-900">292,722</span></p>
+                </div>
+
+                <!-- Candidate 2: Ari Patrinos (Republican) --><div class="candidate-card shadow-lg hover:shadow-2xl transition duration-300">
+                    <img src="Patrinos.jpg" alt="Image of Ari Patrinos" class="candidate-image">
+                    <p class="candidate-name text-2xl font-semibold mt-4">
+                        Ari Patrinos (Website no longer exists)
+                    </p>
+                    <p class="party-label text-xl font-bold party-republican">Republican</p>
+                    <p class="vote-count text-lg mt-2">Votes Received: <span class="font-extrabold text-blue-900">46,557</span></p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Additional Section for Information/Source --><section id="about-us" class="mb-12 pt-10 border-t-4 border-blue-600 p-6 bg-white rounded-lg shadow-inner">
+            <h3 class="text-2xl font-bold mb-4 text-blue-800">Sources</h3>
+            <p class="text-gray-600 mb-4">
+                The results displayed here reflect the general election totals for the 2025 Philadelphia Municipal Election for the District Attorney and City Controller races, as reported by the City of Philadelphia. All vote totals are final, certified numbers.
+            </p>
+            <p class="text-sm text-gray-500">
+                Related Information Sources: <a href="https://thephiladelphiacitizen.org/pa-election-guide/" target="_blank" rel="noopener noreferrer" class="text-blue-500 hover:text-blue-700 underline">Philadelphia Citizen Election Guide</a> | 
+                <a href="https://vote.phila.gov/results/" target="_blank" rel="noopener noreferrer" class="text-blue-500 hover:text-blue-700 underline">City of Philadelphia Election Results</a>
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Footer Section --><footer class="bg-gray-900 text-white p-6 mt-10 shadow-inner">
+        <div class="container mx-auto text-center text-sm">
+            
+            <p class="mt-2">Data compiled by independent sources. For more projects, visit: 
+                <a href="https://github.com/thegeoffjackson" target="_blank" rel="noopener noreferrer" class="text-blue-400 hover:text-blue-200 underline">thegeoffjackson on GitHub</a>
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
